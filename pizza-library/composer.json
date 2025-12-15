@@ -1,0 +1,20 @@
+{
+    "name": "anora/pizza-library",
+    "description": "Библиотека для создания и приготовления пиццы",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+      {
+        "name": "Anora"
+      }
+    ],
+    "autoload": {
+      "psr-4": {
+        "Pizza\\": "src/"
+      }
+    },
+    "require": {},
+    "minimum-stability": "stable",
+    "prefer-stable": true
+  }
+  
